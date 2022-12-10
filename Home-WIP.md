@@ -11,14 +11,15 @@ Chatfilter was built to moderate chat for Minecraft this version runs on spigot 
 Missed versions between are untested and shouldn't have any issues though. Open an issue if any issue happens.
 
 Chatfilter will cover Chat, Messages, Anvil, and Signs.
+
 ### Commands
-#/Chatfilter help 
+## /Chatfilter help 
 It will display all commands.
-#/Chatfilter list
+## /Chatfilter list
 Will display all players with flags/mutes
-#/Chatfilter unmute <Player>
+## /Chatfilter unmute <Player>
 Will unmute <Player>.
-#/Chatfilter check <Player>
+## /Chatfilter check <Player>
 Will show all of the player's infractions
 
 
