@@ -5,8 +5,8 @@ Will keep track of the activity of muted players. Players will be auto-added to 
 ### Activewatch.yml
 This will keep track of all players who are currently flagged. 
 ### config.yml
-`# Blocked words can not contain capitals. The following format must be followed 
-#  Word, Reason eg'penguin, he has flipper' 
+` Blocked words can not contain capitals. The following format must be followed 
+  Word, Reason eg'penguin, he has flipper' 
 Blocked words:
 - noot, I don't like this
 - bob, It's tasty
